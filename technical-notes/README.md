@@ -10,6 +10,8 @@ This section contains the publicly released Technical documentation for the Blee
 
 - [TN-003 – Mathematical Scalability Beyond the Yet-Known Practical Limits of Prepress Production](TN-003-Mathematical-Scalability-Beyond-the-Yet-Known-Practical-Limits-of-Prepress-Production.md)
 
+- [TN-004 – Automated Individual Spot Color Wedge Generation Based on Available Production Space](TN-004-Automated-Individual-Spot-Color-Wedge-Generation.md)
+
 Additional Technical Notes will be released as the BleedMaster project evolves.
 
 ---
