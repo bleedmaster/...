@@ -63,6 +63,8 @@ The following Technical Notes are currently available:
 
 - [TN-003 – Mathematical Scalability Beyond the Yet-Known Practical Limits of Prepress Production](technical-notes/TN-003-Mathematical-Scalability-Beyond-the-Yet-Known-Practical-Limits-of-Prepress-Production.md)
 
+- [TN-004 – Automated Individual Spot Color Wedge Generation Based on Available Production Space](technical-notes/TN-004-Automated-Individual-Spot-Color-Wedge-Generation.md)
+
 **Additional Technical Notes will be released as the BleedMaster project evolves.**
 
 ---
