@@ -12,6 +12,8 @@ This section contains the publicly released Technical documentation for the Blee
 
 - [TN-004 – Automated Individual Spot Color Wedge Generation Based on Available Production Space](TN-004-Automated-Individual-Spot-Color-Wedge-Generation.md)
 
+- [TN-006 – Operational Independence and Long-Term Production Continuity](TN-006-Operational-Independence-and-Long-Term-Production-Continuity.md)
+
 Additional Technical Notes will be released as the BleedMaster project evolves.
 
 ---
