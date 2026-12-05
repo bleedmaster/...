@@ -65,6 +65,8 @@ The following Technical Notes are currently available:
 
 - [TN-004 – Automated Individual Spot Color Wedge Generation Based on Available Production Space](technical-notes/TN-004-Automated-Individual-Spot-Color-Wedge-Generation.md)
 
+- [TN-005 – Intelligent and Adaptive Job Information Generation for PDF Production](technical-notes/TN-005-Intelligent-and-Adaptive-Job-Information-Generation-for-PDF-Production.md)
+
 - [TN-006 – Operational Independence and Long-Term Production Continuity](technical-notes/TN-006-Operational-Independence-and-Long-Term-Production-Continuity.md)
 
 **Additional Technical Notes will be released as the BleedMaster project evolves.**
